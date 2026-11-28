@@ -3,7 +3,8 @@
 
 local dillon = {
   role = "software engineer",
-  company = "cloudflare",
+  company = "anthropic",
+
   location = "raleigh, nc",
   harness = "pi",
   languages = { "typescript", "rust", "lua", "ocaml" },
